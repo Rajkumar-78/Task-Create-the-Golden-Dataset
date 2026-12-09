@@ -1,0 +1,8 @@
+dimension,category,question_count
+document_type,.csv,4
+document_type,.pdf,18
+document_type,unanswerable,3
+difficulty,multi_chunk,7
+difficulty,simple_fact,11
+difficulty,table_csv,4
+difficulty,unanswerable,3
